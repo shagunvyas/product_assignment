@@ -1,7 +1,7 @@
 # product_assignment
 # khata.ai: check the bill before you pay it
 
-**Live prototype:** https://shagunvyas.github.io/product_assignment/
+**Live prototype:** https://sensational-stroopwafel-01f16c.netlify.app/
 
 **The problem:** teams stop using an AI tool by Week 3 because they stop trusting it.
 **My user:** a finance or ops manager who checks vendor bills.
